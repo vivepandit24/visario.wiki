@@ -2,7 +2,7 @@
 
 # Table of content
 - Developers handbook
-  - Development tools
+        - Development tools
 	- Development environment
 	- Staging server
 	- Production server

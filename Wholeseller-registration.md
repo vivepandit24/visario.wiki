@@ -1,0 +1,1 @@
+edit as per [#11](https://github.com/vivepandit24/visario/issues/11)
